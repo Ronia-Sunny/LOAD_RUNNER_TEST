@@ -24,13 +24,13 @@ Groups=1
 Vusers=10
 Tranzactions=7
 Rendezvous=0
-Result_file=C:\Load Runner\Controller\Results\res1\res1.lrr
-ResCleanName=res1
+Result_file=C:\Load Runner\Controller\Results\res2\res2.lrr
+ResCleanName=res2
 ResSymName=
 DEFAULT_NFS_LESS_MODE=1
 AutoSetResults=0
 AutoOverwriteResults=0
-BaseResultsName=res1
+BaseResultsName=res2
 MaxVuserSeedNumberUsed=0
 PlannedNumOfVusers=1
 PrivatePlannedNumOfVusers=0
@@ -760,7 +760,7 @@ GraphYAxisName=#Transactions/sec
 XAxisLabelsStyle=RelativeTime
 AggregateFunction=SumPerSec
 ShowChaosEvents=YES
-Is_On_Panel=-1
+Is_On_Panel=5
 Description=Displays the number of successful transactions performed during each second of a load test. This graph helps you determine the actual transaction load on your system at any given moment.
 ColumnCaption_0=Color
 ColumnCaption_1=Scale
@@ -781,7 +781,7 @@ GraphYAxisName=#Transactions/sec
 XAxisLabelsStyle=RelativeTime
 AggregateFunction=SumPerSec
 ShowChaosEvents=YES
-Is_On_Panel=6
+Is_On_Panel=-1
 Description=Displays the number of successful transactions performed and grouped by virtual location during each second of a load test. This graph helps you determine the actual transaction load on your system at any given moment.
 ColumnCaption_0=Color
 ColumnCaption_1=Scale
@@ -802,7 +802,7 @@ GraphYAxisName=#Transactions/sec
 XAxisLabelsStyle=RelativeTime
 AggregateFunction=SumPerSec
 ShowChaosEvents=YES
-Is_On_Panel=5
+Is_On_Panel=-1
 Description=Displays the number of unsuccessful transactions performed during each second of a load test.
 ColumnCaption_0=Color
 ColumnCaption_1=Scale
@@ -1750,7 +1750,7 @@ MachinesCount=IntV1|0
 }
 
 {ScenarioDiagnostics
-XMLData=<Mediators distribution = "1" enabled= "1" ><Mediator type= "SARM" enabled= "0" ><Machine name = "" type = "Win2000" ><Connection><Firewall enabled="0" listener=""/></Connection></Machine><TOPOLOGY></TOPOLOGY></Mediator><Mediator type= "OracleDB" enabled= "0" ><Machine name = "" type = "Win2000" ><Connection><Firewall enabled="0" listener=""/></Connection></Machine><TOPOLOGY></TOPOLOGY></Mediator><Mediator type= "WebPage" enabled= "1" ></Mediator><Mediator type= "J2EE" enabled= "0" ></Mediator><Mediator type= "SiebelDB" enabled= "0" ><Machine name = "" type = "Win2000" ><Connection><Firewall enabled="0" listener=""/></Connection></Machine><TOPOLOGY></TOPOLOGY></Mediator><Mediator type="SAP" enabled="0"><Machine name="" type="Win2000"><Connection><Firewall enabled="0" listener=""/></Connection></Machine><TOPOLOGY><SERVER host="" instance="" RouterString=""><LOGIN username="" password="693949c9e" client_num=""/></SERVER></TOPOLOGY></Mediator></Mediators>
+XMLData=<Mediators distribution = "1" enabled= "1" ><Mediator type= "SARM" enabled= "0" ><Machine name = "" type = "Win2000" ><Connection><Firewall enabled="0" listener=""/></Connection></Machine><TOPOLOGY></TOPOLOGY></Mediator><Mediator type= "OracleDB" enabled= "0" ><Machine name = "" type = "Win2000" ><Connection><Firewall enabled="0" listener=""/></Connection></Machine><TOPOLOGY></TOPOLOGY></Mediator><Mediator type= "WebPage" enabled= "1" ></Mediator><Mediator type= "J2EE" enabled= "0" ></Mediator><Mediator type= "SiebelDB" enabled= "0" ><Machine name = "" type = "Win2000" ><Connection><Firewall enabled="0" listener=""/></Connection></Machine><TOPOLOGY></TOPOLOGY></Mediator><Mediator type="SAP" enabled="0"><Machine name="" type="Win2000"><Connection><Firewall enabled="0" listener=""/></Connection></Machine><TOPOLOGY><SERVER host="" instance="" RouterString=""><LOGIN username="" password="6939597ae" client_num=""/></SERVER></TOPOLOGY></Mediator></Mediators>
 }
 
 {ScenarioSchedulerConfig
@@ -1781,8 +1781,8 @@ XMLData=<Mediators distribution = "1" enabled= "1" ><Mediator type= "SARM" enabl
                   <PrevAction />
                 </StartCondition>
                 <Batch>
-                  <Count>10</Count>
-                  <Interval>10</Interval>
+                  <Count>1</Count>
+                  <Interval>30</Interval>
                 </Batch>
                 <TotalVusersNumber>10</TotalVusersNumber>
               </RampUp>
@@ -1850,7 +1850,7 @@ XMLData=<Mediators distribution = "1" enabled= "1" ><Mediator type= "SARM" enabl
 }
 
 {ScenarioSLAConfig
-<?xml version="1.0" encoding="UTF-8"?><SLA Version="1.0"><TxList><Tx>vuser_end_Transaction</Tx><Tx>vuser_init_Transaction</Tx><Tx>Action_Transaction</Tx></TxList><SLARules><TrackingPeriodType>Default</TrackingPeriodType><TrackingPeriodValue></TrackingPeriodValue><TrackingPeriodTimeScale></TrackingPeriodTimeScale></SLARules></SLA>
+<?xml version="1.0" encoding="UTF-8"?><SLA Version="1.0"><TxList><Tx>vuser_end_Transaction</Tx><Tx>searchProduct_Transaction</Tx><Tx>vuser_init_Transaction</Tx><Tx>Register_Transaction</Tx><Tx>Login_Transaction</Tx><Tx>AddtoCart_Transaction</Tx><Tx>Logout_Transaction</Tx></TxList><SLARules><TrackingPeriodType>Default</TrackingPeriodType><TrackingPeriodValue></TrackingPeriodValue><TrackingPeriodTimeScale></TrackingPeriodTimeScale></SLARules></SLA>
 }
 
 {ScenarioSEVConfig

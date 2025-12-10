@@ -1,0 +1,17 @@
+Start auto log messages stack - Iteration 3.	[MsgId: MMSG-10545]
+searchProduct.c(74): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_47.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+searchProduct.c(74): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000003_desktops_125.jpg" in HTML "https://demowebshop.tricentis.com/computers"  	[MsgId: MMSG-26659]
+searchProduct.c(74): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000232_notebooks_125.png" in HTML "https://demowebshop.tricentis.com/computers"  	[MsgId: MMSG-26659]
+searchProduct.c(74): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000005_accessories_125.jpg" in HTML "https://demowebshop.tricentis.com/computers"  	[MsgId: MMSG-26659]
+searchProduct.c(74): Error -27720: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/content/images/thumbs/0000232_notebooks_125.png". Set the "Step Timeout caused by resources is a warning" Runtime Setting to Yes/No to have this message as a warning/error, respectively  	[MsgId: MERR-27720]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 3.	[MsgId: MMSG-10545]
+searchProduct.c(74): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000232_notebooks_125.png" in HTML "https://demowebshop.tricentis.com/computers"  	[MsgId: MMSG-26659]
+searchProduct.c(74): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000005_accessories_125.jpg" in HTML "https://demowebshop.tricentis.com/computers"  	[MsgId: MMSG-26659]
+searchProduct.c(74): Connection to demowebshop.tricentis.com:443 closed after being inactive for 60 seconds, exceeding the "HTTP Keep-Alive timeout" Runtime Setting (60 seconds). URL="https://demowebshop.tricentis.com/content/images/thumbs/0000005_accessories_125.jpg"  	[MsgId: MMSG-27647]
+searchProduct.c(74): Error -27720: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/content/images/thumbs/0000232_notebooks_125.png". Set the "Step Timeout caused by resources is a warning" Runtime Setting to Yes/No to have this message as a warning/error, respectively  	[MsgId: MERR-27720]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
