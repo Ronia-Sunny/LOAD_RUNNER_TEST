@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Content-Length: 5917
+Content-Type: text/html; charset=utf-8
+Date: Wed, 10 Dec 2025 10:06:54 GMT
+Server: Microsoft-IIS/10.0
+Cache-Control: private
+Content-Encoding: gzip
+Set-Cookie: Nop.customer=0cb259f1-5270-429d-8a78-7e22870ee1e4; expires=Thu, 10-Dec-2026 10:06:54 GMT; path=/; HttpOnly
+Set-Cookie: __RequestVerificationToken=c2A0WtFzxs5ocA609uuGZzk9EpL8QYwTg4zhIHLG_HkAVBwaE_SkPVPU3EPARC0dPPin_Hi_NVeIsjObUeMUD38j5d7TG2D_YOzBsx9jVwU1; path=/; HttpOnly
+Vary: Accept-Encoding
+X-AspNetMvc-Version: 5.2
+X-Frame-Options: SAMEORIGIN
+X-AspNet-Version: 4.0.30319
+X-Powered-By: ASP.NET
+

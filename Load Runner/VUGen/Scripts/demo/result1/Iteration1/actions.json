@@ -1,0 +1,127 @@
+[
+    {
+        "actionName": "Register",
+        "steps": [
+            {
+                "stepId": "STEP2",
+                "stepName": "Url: register",
+                "infFile": "t2.inf",
+                "time": 1765361214160
+            },
+            {
+                "stepId": "STEP3",
+                "stepName": "Submit Data: register_2",
+                "infFile": "t3.inf",
+                "time": 1765361214678
+            },
+            {
+                "stepId": "STEP4",
+                "stepName": "Submit Data: register_3",
+                "infFile": "t4.inf",
+                "time": 1765361215126
+            },
+            {
+                "stepId": "STEP5",
+                "stepName": "Submit Data: register_4",
+                "infFile": "t5.inf",
+                "time": 1765361215632
+            }
+        ],
+        "transactions": []
+    },
+    {
+        "actionName": "Login",
+        "steps": [],
+        "transactions": []
+    },
+    {
+        "actionName": "searchProduct",
+        "steps": [
+            {
+                "stepId": "STEP6",
+                "stepName": "Url: searchtermautocomplete",
+                "infFile": "t6.inf",
+                "time": 1765361216172
+            },
+            {
+                "stepId": "STEP7",
+                "stepName": "Url: search",
+                "infFile": "t7.inf",
+                "time": 1765361216897
+            },
+            {
+                "stepId": "STEP8",
+                "stepName": "Url: searchtermautocomplete_2",
+                "infFile": "t8.inf",
+                "time": 1765361217210
+            },
+            {
+                "stepId": "STEP9",
+                "stepName": "Url: search_3",
+                "infFile": "t9.inf",
+                "time": 1765361217890
+            },
+            {
+                "stepId": "STEP10",
+                "stepName": "Link: Computers",
+                "infFile": "t10.inf",
+                "time": 1765361218509
+            },
+            {
+                "stepId": "STEP11",
+                "stepName": "Url: searchtermautocomplete_3",
+                "infFile": "t11.inf",
+                "time": 1765361219029
+            },
+            {
+                "stepId": "STEP12",
+                "stepName": "Url: search_4",
+                "infFile": "t12.inf",
+                "time": 1765361219795
+            },
+            {
+                "stepId": "STEP13",
+                "stepName": "Link: Computers_2",
+                "infFile": "t13.inf",
+                "time": 1765361220473
+            },
+            {
+                "stepId": "STEP14",
+                "stepName": "Link: Notebooks",
+                "infFile": "t14.inf",
+                "time": 1765361221168
+            },
+            {
+                "stepId": "STEP15",
+                "stepName": "Link: 14.1-inch Laptop",
+                "infFile": "t15.inf",
+                "time": 1765361222361
+            }
+        ],
+        "transactions": []
+    },
+    {
+        "actionName": "AddtoCart",
+        "steps": [
+            {
+                "stepId": "STEP16",
+                "stepName": "Submit Data: 1",
+                "infFile": "t16.inf",
+                "time": 1765361223171
+            }
+        ],
+        "transactions": []
+    },
+    {
+        "actionName": "Logout",
+        "steps": [
+            {
+                "stepId": "STEP17",
+                "stepName": "Url: logout",
+                "infFile": "t17.inf",
+                "time": 1765361224135
+            }
+        ],
+        "transactions": []
+    }
+]

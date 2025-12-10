@@ -1,0 +1,11 @@
+[t12]
+FileName1=t12.htm
+URL1=https://demowebshop.tricentis.com/search?Q=Books&As=false&Cid=0&Isc=false&Mid=0&Pf=&Pt=&Sid=false
+Total=1
+RequestHeaderFile=t12_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t12_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_12.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

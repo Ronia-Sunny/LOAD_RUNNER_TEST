@@ -1,0 +1,12 @@
+[vuser_init]
+SnapshotIndex=I1_vuser_init
+[searchProduct]
+SnapshotIndex=I1_searchProduct
+[Logout]
+SnapshotIndex=I1_Logout
+[Register]
+SnapshotIndex=I1_Register
+[Login]
+SnapshotIndex=I1_Login
+[AddtoCart]
+SnapshotIndex=I1_AddtoCart

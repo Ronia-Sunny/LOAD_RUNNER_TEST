@@ -1,0 +1,18 @@
+GET /notebooks HTTP/1.1
+Host: demowebshop.tricentis.com
+Connection: keep-alive
+sec-ch-ua: "Google Chrome";v="113", "Chromium";v="113", "Not-A.Brand";v="24"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: https://demowebshop.tricentis.com/computers
+Accept-Encoding: gzip, deflate, br
+Accept-Language: en-US,en;q=0.9
+Cookie: Nop.customer=0366c00c-d6da-4608-94d9-7e7be70a1f8b; ARRAffinity=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; ARRAffinitySameSite=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; __utma=78382081.827798277.1765360858.1765360858.1765360858.1; __utmc=78382081; __utmz=78382081.1765360858.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); __utmt=1; __RequestVerificationToken=rlnmcOwBxT3yvgwZX-xIGD69sEa4WuCFjcCZ17Bpnd0LbRcRf4Ih3-J9IZU63X_GkOdBFoPjYquitMpvVqZm5Sv8npY0mvyIGEi-T1ad28A1; NOPCOMMERCE.AUTH=009AB845724BDAB12D0A5E1D93B544D3A6BFCE31446C26B1B0130DE1E23424B0A3797A388A0FED1CC509CA2F67C0F86C55116C3FD5684B7A82E042541FDAF26C010DC28A6F97C93FEAB79AE4CC3AAC3C953BFA3BD4787E5587FF51033177F3CE166FFA4CBB39D287FB7AAC45A442E2DF5D86066BF94E263B3EF3CB6C5469AE3C7DFD6FB9305825E9C1F1BA0EFE2A50306CE964D9762187E799B59CDDF61E9F5B; __utmb=78382081.12.10.1765360858
+

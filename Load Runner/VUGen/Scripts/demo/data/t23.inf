@@ -1,0 +1,13 @@
+[t23]
+FileName1=t23.htm
+URL1=https://demowebshop.tricentis.com/
+Total=2
+RequestHeaderFile=t23_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t23_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_23.xml
+FileName2=t23_0000224_141-inch-laptop_32.png
+URL2=https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_32.png
+[ProtocolInfo]
+ProtocolId=QTWeb

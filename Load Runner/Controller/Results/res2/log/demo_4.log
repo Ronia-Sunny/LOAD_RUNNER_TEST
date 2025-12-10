@@ -1,0 +1,11 @@
+Start auto log messages stack - Iteration 2.	[MsgId: MMSG-10545]
+searchProduct.c(118): web_link("14.1-inch Laptop") highest severity level was "warning", 90698 body bytes, 2295 header bytes  	[MsgId: MMSG-26388]
+Ending action searchProduct.	[MsgId: MMSG-15918]
+Starting action AddtoCart.	[MsgId: MMSG-15919]
+AddtoCart.c(4): web_add_auto_header("Accept-Language") started  	[MsgId: MMSG-26355]
+AddtoCart.c(4): web_add_auto_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+AddtoCart.c(7): lr_think_time: 10.00 seconds.	[MsgId: MMSG-15948]
+AddtoCart.c(9): web_url("ajax_loader_large.gif") started  	[MsgId: MMSG-26355]
+AddtoCart.c(9): Error -27720: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/ajax_loader_large.gif". Set the "Step Timeout caused by resources is a warning" Runtime Setting to Yes/No to have this message as a warning/error, respectively  	[MsgId: MERR-27720]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
